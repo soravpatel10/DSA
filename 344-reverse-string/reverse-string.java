@@ -4,12 +4,14 @@ class Solution {
     }
 
     public void solve(char[] s, int left, int right){
-        if(left >= right) return ;
+        if(left >= right){
+            return;
+        }
 
         char temp = s[left];
         s[left] = s[right];
         s[right] = temp;
 
-        solve(s, left+1, right-1);
+        solve(s, left+1 , right-1 );
     }
 }
